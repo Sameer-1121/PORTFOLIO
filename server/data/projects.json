@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "SIH26169 · FSOC Tracking",
+    "description": "Smart India Hackathon 2026 entry on an ISRO problem statement: AI-based virtual camera tracking for coarse alignment of mobile free-space optical communication terminals.",
+    "tags": ["AI", "Computer Vision", "ISRO"],
+    "link": ""
+  },
+  {
+    "id": 2,
+    "title": "Valorant-style Portfolio",
+    "description": "This website. A full-stack portfolio with a React and Tailwind frontend, plus an Express backend that serves projects and saves contact messages.",
+    "tags": ["React", "Tailwind", "Node", "Express"],
+    "link": ""
+  }
+]
