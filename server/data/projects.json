@@ -1,16 +1,38 @@
 [
   {
     "id": 1,
-    "title": "SIH26169 · FSOC Tracking",
-    "description": "Smart India Hackathon 2026 entry on an ISRO problem statement: AI-based virtual camera tracking for coarse alignment of mobile free-space optical communication terminals.",
-    "tags": ["AI", "Computer Vision", "ISRO"],
-    "link": ""
+    "title": "SIH26085 · Flood Nowcasting",
+    "description": "Smart India Hackathon 2026 idea (team Dooms Dynasty): an urban flood nowcasting system that couples rainfall forecasts with terrain and drainage data to predict 0 to 3 hour flood risk and flag unsafe roads on a GIS map.",
+    "tags": ["ML", "GIS", "FastAPI", "Disaster Management", "Idea Stage"],
+    "link": "",
+    "image": "/projects/sih26085.svg"
   },
   {
     "id": 2,
-    "title": "Valorant-style Portfolio",
+    "title": "My Portfolio",
     "description": "This website. A full-stack portfolio with a React and Tailwind frontend, plus an Express backend that serves projects and saves contact messages.",
     "tags": ["React", "Tailwind", "Node", "Express"],
     "link": ""
+  },
+  {
+  "id": 3,
+  "title": "LifeLink",
+  "description": "A smart blood donation and emergency management platform that connects donors, hospitals, and blood banks to simplify blood requests, donor management, and emergency coordination.",
+  "tags": ["React", "JavaScript", "Tailwind CSS", "UI/UX"],
+  "link": ""
+  },
+  {
+  "id": 4,
+  "title": "TravelBharat",
+  "description": "A tourism platform showcasing India's diverse destinations, cultural heritage, and popular attractions through an interactive and user-friendly interface.",
+  "tags": ["React", "JavaScript", "Tailwind CSS", "Vite"],
+  "link": "https://travel-bharat-psi.vercel.app/"
+  },
+  {
+  "id": 5,
+  "title": "HunarHub",
+  "description": "A service discovery platform that connects customers with skilled professionals, making it easier to explore local services and find the right experts.",
+  "tags": ["React", "JavaScript", "Tailwind CSS", "UI/UX"],
+  "link": "https://hunar-hub-bay.vercel.app/"
   }
 ]
