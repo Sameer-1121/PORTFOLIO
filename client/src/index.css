@@ -90,3 +90,24 @@ body { background: var(--color-bg); color: var(--color-cream); font-family: var(
   .loader-panel { transition: none; }
   .pulse-diamond { animation: none; }
 }
+
+/* Project card shine */
+@keyframes shine {
+  from { transform: translateX(-130%) skewX(-20deg); }
+  to   { transform: translateX(420%) skewX(-20deg); }
+}
+.card-shine::after {
+  content: "";
+  position: absolute;
+  top: 0; bottom: 0; left: 0;
+  width: 35%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .14), transparent);
+  transform: translateX(-130%) skewX(-20deg);
+  pointer-events: none;
+  z-index: 20;
+}
+.card-shine:hover::after { animation: shine .9s ease; }
+
+@media (prefers-reduced-motion: reduce) {
+  .card-shine:hover::after { animation: none; }
+}
