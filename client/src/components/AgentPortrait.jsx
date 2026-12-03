@@ -4,9 +4,9 @@ export default function AgentPortrait({ src = "/agent.cutout.png" }) {
   const [failed, setFailed] = useState(false);
 
   return (
-    <div className="pointer-events-none absolute bottom-0 right-[6%] hidden h-[96%] w-[38%] items-end justify-center lg:flex">
+    <div className="pointer-events-none relative order-2 mx-auto mt-8 flex h-[430px] w-full max-w-sm items-end justify-center lg:absolute lg:bottom-0 lg:right-[6%] lg:mx-0 lg:mt-0 lg:h-[96%] lg:w-[38%] lg:max-w-none">
       {/* big S behind the character */}
-      <span className="absolute top-[2%] select-none font-cond text-[30vw] font-extrabold leading-none text-bg/20">
+      <span className="absolute top-0 select-none font-cond text-[55vw] font-extrabold leading-none text-bg/20 sm:text-[320px] lg:top-[2%] lg:text-[30vw]">
         S
       </span>
 

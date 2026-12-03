@@ -3,10 +3,13 @@ import AgentPortrait from "./AgentPortrait.jsx";
 
 export default function Hero() {
   return (
-    <header id="top" className="relative flex min-h-[88vh] items-center overflow-hidden">
-      <div className="slash absolute inset-y-0 -right-[8%] w-[70%] bg-val opacity-35 md:w-[48%] md:opacity-95" />
+    <header
+      id="top"
+      className="relative flex min-h-[88vh] flex-col justify-center overflow-hidden pt-10 lg:flex-row lg:items-center lg:pt-0"
+    >
+      <div className="slash absolute inset-y-0 -right-[8%] w-[70%] bg-val opacity-40 md:w-[48%] md:opacity-95" />
       <AgentPortrait />
-      <div className="relative mx-auto w-full max-w-6xl px-5">
+      <div className="relative order-1 mx-auto w-full max-w-6xl px-5">
         <div className="font-cond text-sm font-semibold uppercase tracking-[.3em] text-val">
           // B.Tech Computer Science
         </div>
