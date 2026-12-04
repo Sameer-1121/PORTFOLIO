@@ -1,5 +1,6 @@
 import Button from "./Button.jsx";
 import AgentPortrait from "./AgentPortrait.jsx";
+import Typewriter from "./Typewriter.jsx";
 
 export default function Hero() {
   return (
@@ -13,9 +14,10 @@ export default function Hero() {
         <div className="font-cond text-sm font-semibold uppercase tracking-[.3em] text-val">
           // B.Tech Computer Science
         </div>
-        <h1 className="my-4 font-cond text-[clamp(72px,16vw,190px)] font-extrabold uppercase leading-[.85]">
+        <h1 className="mb-2 mt-4 font-cond text-[clamp(72px,16vw,190px)] font-extrabold uppercase leading-[.85]">
           SAME<span className="text-val">ER</span>
         </h1>
+        <Typewriter />
         <p className="mb-8 max-w-md text-lg text-cream/80">
           I build software, break problems down, and ship. Think of me as the teammate who’s always working on the next round.
         </p>

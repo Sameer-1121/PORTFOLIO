@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState } from "react";
+import { projectImage } from "../utils/projectImage.js";
 
-export default function ProjectCard({ index, project }) {
-  const { title, description, tags = [], link, image: imageProp } = project;
-  const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
-  const image = imageProp || `/projects/${slug}.svg`;
+export default function ProjectCard({ index, project, onOpen }) {
+  const { title, description, tags = [] } = project;
+  const image = projectImage(project);
   const [shown, setShown] = useState(false);
   const [imgFailed, setImgFailed] = useState(false);
   const ref = useRef(null);
@@ -20,22 +20,20 @@ export default function ProjectCard({ index, project }) {
     return () => io.disconnect();
   }, []);
 
-  const Wrapper = link ? "a" : "div";
-  const hasImage = image && !imgFailed;
-
   return (
     <div
       ref={ref}
       className={`h-full ${shown ? "anim-up" : "opacity-0"}`}
       style={{ animationDelay: `${(index % 3) * 120}ms` }}
     >
-      <Wrapper
-        {...(link ? { href: link, target: "_blank", rel: "noreferrer" } : {})}
-        className="card-shine group relative block h-full overflow-hidden bg-panel p-7 transition duration-300 hover:-translate-y-2 [clip-path:polygon(0_0,calc(100%-22px)_0,100%_22px,100%_100%,0_100%)]"
+      <button
+        type="button"
+        onClick={() => onOpen(project)}
+        className="card-shine group relative block h-full w-full cursor-pointer overflow-hidden bg-panel p-7 text-left transition duration-300 hover:-translate-y-2 [clip-path:polygon(0_0,calc(100%-22px)_0,100%_22px,100%_100%,0_100%)]"
       >
         {/* background art */}
         <div className="absolute inset-0 z-0">
-          {hasImage ? (
+          {!imgFailed ? (
             <>
               <img
                 src={image}
@@ -78,14 +76,12 @@ export default function ProjectCard({ index, project }) {
             ))}
           </div>
 
-          {link && (
-            <div className="mt-5 flex translate-y-2 items-center gap-2 font-cond text-sm font-semibold uppercase tracking-[.25em] text-val opacity-0 transition duration-300 group-hover:translate-y-0 group-hover:opacity-100">
-              View project
-              <span className="transition-transform duration-300 group-hover:translate-x-1.5">»</span>
-            </div>
-          )}
+          <div className="mt-5 flex items-center gap-2 font-cond text-sm font-semibold uppercase tracking-[.25em] text-val transition duration-300 md:translate-y-2 md:opacity-0 md:group-hover:translate-y-0 md:group-hover:opacity-100">
+            View details
+            <span className="transition-transform duration-300 group-hover:translate-x-1.5">»</span>
+          </div>
         </div>
-      </Wrapper>
+      </button>
     </div>
   );
 }
