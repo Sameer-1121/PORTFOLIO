@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { API, links } from "../config.js";
+import { API } from "../config.js";
+import SocialLinks from "./SocialLinks.jsx";
 
 const input =
   "w-full border border-bg/30 bg-bg/90 px-4 py-3 text-cream placeholder:text-mute focus:border-cream focus:outline-none";
@@ -27,13 +28,6 @@ export default function Contact() {
       setStatus({ type: "error", text: err.message });
     }
   }
-
-  const socials = [
-    ["GitHub", links.github],
-    ["LinkedIn", links.linkedin],
-    ["Resume", links.resume],
-    ["Email", links.email && `mailto:${links.email}`],
-  ].filter(([, href]) => href);
 
   return (
     <section id="contact" className="py-10">
@@ -70,15 +64,10 @@ export default function Contact() {
           )}
         </form>
 
-        {socials.length > 0 && (
-          <div className="mt-8 flex flex-wrap justify-center gap-7 font-cond text-lg font-bold uppercase tracking-[.2em]">
-            {socials.map(([label, href]) => (
-              <a key={label} href={href} target="_blank" rel="noreferrer" className="border-b-2 border-bg hover:opacity-70">
-                {label}
-              </a>
-            ))}
-          </div>
-        )}
+        <div className="mt-14">
+          <div className="mb-4 font-cond text-sm font-bold uppercase tracking-[.3em]">Or find me on</div>
+          <SocialLinks />
+        </div>
       </div>
     </section>
   );
