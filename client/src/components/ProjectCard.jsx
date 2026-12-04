@@ -1,7 +1,9 @@
 import { useEffect, useRef, useState } from "react";
 
 export default function ProjectCard({ index, project }) {
-  const { title, description, tags = [], link, image } = project;
+  const { title, description, tags = [], link, image: imageProp } = project;
+  const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+  const image = imageProp || `/projects/${slug}.svg`;
   const [shown, setShown] = useState(false);
   const [imgFailed, setImgFailed] = useState(false);
   const ref = useRef(null);
