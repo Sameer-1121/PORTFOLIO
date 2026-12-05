@@ -1,6 +1,5 @@
 import { useState } from "react";
 import { Analytics } from "@vercel/analytics/react";
-import Crosshair from "./components/Crosshair.jsx";
 import Loader from "./components/Loader.jsx";
 import Navbar from "./components/Navbar.jsx";
 import Hero from "./components/Hero.jsx";
@@ -17,7 +16,6 @@ export default function App() {
 
   return (
     <>
-      <Crosshair />
       <Analytics />
       {!isHome ? (
         <NotFound />
